@@ -1,9 +1,13 @@
 #There and Back Again
 
-###Core Components
+###What is Product Discovery?
+A cross-disciplinary and an intensive time-boxed session to help define your product roadmap.
 
 
-####What is Product Discovery?
+##Core Components
+
+
+
 
 1. Understand
 2. Explore
