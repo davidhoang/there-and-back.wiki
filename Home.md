@@ -1,12 +1,25 @@
 #There and Back Again
 
+##Intro
+* Product Design at One Medical
+* Studio Manager at The Rock Tumbler Collective
+* Previously at Black Pixel
+
+About me
+* BFA in Drawing and Painting (Minor in Humanities and Art History)
+*Not a developer, but I love making things
+*Enjoys traveling and learning from those experiences
+*Favorite iPhone is still the 4S
+*Live in Seattle, but work in San Francisco
+*I don't care about the headphone jack because I still listen to music on my iPod classic!
+
 ![](https://github.com/davidhoang/there-and-back/blob/master/presentation_assets/slides/tb_curiousoctopus.001.jpeg?raw=true)
 
 ###Strategy in words can often feel like this
 
 ![How to draw an owl](https://github.com/davidhoang/there-and-back/blob/master/presentation_assets/owl.jpg?raw=true)
 
-###What is Product Discovery?
+##What is Product Discovery?
 A cross-disciplinary and an intensive time-boxed session to help define your product roadmap.
 
 
