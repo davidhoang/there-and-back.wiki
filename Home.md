@@ -9,7 +9,7 @@ Stay in touch:
 ##Intro
 * Product Design at [One Medical](http://onemedical.com)
 * Studio Manager at [The Rock Tumbler Collective](http://rocktumbler.co)
-* Previously at Black Pixel
+* Previously at Black Pixel, HTC, and ExactTarget
 
 About me
 * BFA in Drawing and Painting (Minor in Humanities and Art History)
