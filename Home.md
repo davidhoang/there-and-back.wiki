@@ -26,13 +26,12 @@ About me
 ##What is Product Discovery?
 A cross-disciplinary and an intensive time-boxed session to help define your product roadmap.
 
+![](https://github.com/davidhoang/there-and-back/blob/master/presentation_assets/slides/tb_productdiscovery_is.jpeg?raw=true)
+
 
 ##Core Components
 
-
-
-
-1. Understand
-2. Explore
-3. Learn
-4. Connect
+##1. Understand
+##2. Explore
+##3. Learn
+##4. Connect
