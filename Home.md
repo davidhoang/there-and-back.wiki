@@ -32,9 +32,9 @@ A cross-disciplinary and an intensive time-boxed session to help define your pro
 ##Core Components
 
 ###1. [Understand](https://github.com/davidhoang/there-and-back/wiki/1.-Understand)
-###2. Explore
-###3. Learn
-###4. Connect
+###2. [Explore](https://github.com/davidhoang/there-and-back/wiki/2.-Explore)
+###3. [Learn](https://github.com/davidhoang/there-and-back/wiki/3.-Learn)
+###4. [Connect](https://github.com/davidhoang/there-and-back/wiki/4.-Connect)
 
 We'll focus mainly on explore in this talk and go pretty deep on it.
 
