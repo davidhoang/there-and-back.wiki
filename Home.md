@@ -35,3 +35,7 @@ A cross-disciplinary and an intensive time-boxed session to help define your pro
 ###2. Explore
 ###3. Learn
 ###4. Connect
+
+We'll focus mainly on explore in this talk and go pretty deep on it.
+
+####[Understand](https://github.com/davidhoang/there-and-back/wiki/1.-Understand)
