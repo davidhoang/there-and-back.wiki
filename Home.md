@@ -2,6 +2,10 @@
 
 Thank you for coming to my talk or visiting this repo. The intent is to keep a living and open conversation around Product Discovery and Exploration. If you have any feedback or ideas I would appreciate you [submitting a GitHub issue](https://github.com/davidhoang/there-and-back/issues) on the matter.
 
+Stay in touch:
+* Follow me on [Twitter](http://twitter.com/davidhoang)
+* [Email me](mailto:david@davidhoang.com)
+
 ##Intro
 * Product Design at [One Medical](http://onemedical.com)
 * Studio Manager at [The Rock Tumbler Collective](http://rocktumbler.co)
