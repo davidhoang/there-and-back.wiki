@@ -5,6 +5,7 @@ Thank you for coming to my talk or visiting this repo. The intent is to keep a l
 Stay in touch:
 * Follow me on [Twitter](http://twitter.com/davidhoang)
 * [Email me](mailto:david@davidhoang.com)
+* Interested in One Medical? [We're hiring](http://www.onemedical.com/jobs/)
 
 ##Intro
 * Product Design at [One Medical](http://onemedical.com)
