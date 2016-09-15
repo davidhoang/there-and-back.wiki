@@ -7,11 +7,15 @@
 
 About me
 * BFA in Drawing and Painting (Minor in Humanities and Art History)
-*Not a developer, but I love making things
-*Enjoys traveling and learning from those experiences
-*Favorite iPhone is still the 4S
-*Live in Seattle, but work in San Francisco
-*I don't care about the headphone jack because I still listen to music on my iPod classic!
+* Not a developer, but I love making things
+* Enjoys traveling and learning from those experiences
+* Favorite iPhone is still the 4S
+* Live in Seattle, but work in San Francisco
+* I don't care about the headphone jack because I still listen to music on my iPod classic!
+
+
+***
+
 
 ![](https://github.com/davidhoang/there-and-back/blob/master/presentation_assets/slides/tb_curiousoctopus.001.jpeg?raw=true)
 
