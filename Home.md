@@ -1,4 +1,4 @@
-#There and Back Again
+# There and Back Again
 
 Thank you for coming to my talk or visiting this repo. The intent is to keep a living and open conversation around Product Discovery and Exploration. If you have any feedback or ideas I would appreciate you [submitting a GitHub issue](https://github.com/davidhoang/there-and-back/issues) on the matter.
 
@@ -7,7 +7,7 @@ Stay in touch:
 * [Email me](mailto:david@davidhoang.com)
 * Interested in One Medical? [We're hiring](http://www.onemedical.com/jobs/)
 
-##Intro
+## Intro
 * Product Design at [One Medical](http://onemedical.com)
 * Studio Manager at [The Rock Tumbler Collective](http://rocktumbler.co)
 * Previously at Black Pixel, HTC, and ExactTarget
@@ -26,23 +26,23 @@ About me
 
 ![](https://github.com/davidhoang/there-and-back/blob/master/presentation_assets/slides/tb_curiousoctopus.001.jpeg?raw=true)
 
-###Strategy in words can often feel like this
+### Strategy in words can often feel like this
 
 ![How to draw an owl](https://github.com/davidhoang/there-and-back/blob/master/presentation_assets/owl.jpg?raw=true)
 
-##What is Product Discovery?
+## What is Product Discovery?
 A cross-disciplinary and an intensive time-boxed session to help define your product roadmap.
 
 ![](https://github.com/davidhoang/there-and-back/blob/master/presentation_assets/slides/tb_productdiscovery_is.jpeg?raw=true)
 
 
-##Core Components
+## Core Components
 
-###1. [Understand](https://github.com/davidhoang/there-and-back/wiki/1.-Understand)
-###2. [Explore](https://github.com/davidhoang/there-and-back/wiki/2.-Explore)
-###3. [Learn](https://github.com/davidhoang/there-and-back/wiki/3.-Learn)
-###4. [Connect](https://github.com/davidhoang/there-and-back/wiki/4.-Connect)
+### 1. [Understand](https://github.com/davidhoang/there-and-back/wiki/1.-Understand)
+### 2. [Explore](https://github.com/davidhoang/there-and-back/wiki/2.-Explore)
+### 3. [Learn](https://github.com/davidhoang/there-and-back/wiki/3.-Learn)
+### 4. [Connect](https://github.com/davidhoang/there-and-back/wiki/4.-Connect)
 
 We'll focus mainly on explore in this talk and go pretty deep on it.
 
-####[Understand](https://github.com/davidhoang/there-and-back/wiki/1.-Understand)
+#### [Understand](https://github.com/davidhoang/there-and-back/wiki/1.-Understand)
